@@ -3,52 +3,52 @@ A comprehensive tutorial can be found [here.](https://www.tutorialspoint.com/uni
 The following are some frequently used commands that are important to running our pipelines.
 
 ### Navigation and Paths
-•	ls
-•	l
-•	h
-•	pwd
-•	cd
-•	.
-•	..
-•	$HOME
-•	ssh
+*	ls
+*	l
+*	h
+*	pwd
+*	cd
+*	.
+*	..
+*	$HOME
+*	ssh
 
 ### Files
-•	mkdir
-•	vim
-•	https://vim.rtorr.com/
-•	Focus on i, x, q!
-•	cat
-•	head
-•	n
-•	tail
-•	-n + -
-•	cut
-•	f
-•	wc
-•	l
-•	c
-•	less
-•	| (pipe)
-•	>
-•	>>
-•	grep
-•	* (wildcard)
-•	cp
-•	r
-•	mv
-•	gunzip
-•	chmod
+*	mkdir
+*	vim
+*	https://vim.rtorr.com/
+*	Focus on i, x, q!
+*	cat
+*	head
+*	n
+*	tail
+*	-n + -
+*	cut
+*	f
+*	wc
+*	l
+*	c
+*	less
+*	| (pipe)
+*	>
+*	>>
+*	grep
+*	* (wildcard)
+*	cp
+*	r
+*	mv
+*	gunzip
+*	chmod
 
 ### Jobs on HTC
-•	module avail
-•	module load
-•	module purge
-•	SLURM
+*	module avail
+*	module load
+*	module purge
+*	SLURM
      - https://crc.pitt.edu/sites/default/files/crc_quicksummary.pdf
 
 ### Misc
-•	^c
-•	history
+*	^c
+*	history
 
 
