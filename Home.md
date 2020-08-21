@@ -1,0 +1,1 @@
+As new members enter the core, there are many training exercises they will practice and resources they will study.  This repository is for combining all those resources into one place for easy access.
