@@ -4,8 +4,8 @@ The following are some frequently used commands that are important to running ou
 
 ### Navigation and Paths
 *	ls
-*	l
-*	h
+	-l
+	-h
 *	pwd
 *	cd
 *	.
@@ -17,17 +17,17 @@ The following are some frequently used commands that are important to running ou
 *	mkdir
 *	vim
 *	https://vim.rtorr.com/
-*	Focus on i, x, q!
+	-Focus on i, x, q!
 *	cat
 *	head
-*	n
+	-n
 *	tail
-*	-n + -
+	-n + -
 *	cut
 *	f
 *	wc
-*	l
-*	c
+	-l
+	-c
 *	less
 *	| (pipe)
 *	>
@@ -35,7 +35,7 @@ The following are some frequently used commands that are important to running ou
 *	grep
 *	* (wildcard)
 *	cp
-*	r
+	-r
 *	mv
 *	gunzip
 *	chmod
