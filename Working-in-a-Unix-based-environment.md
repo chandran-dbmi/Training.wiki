@@ -30,8 +30,8 @@ The following are some frequently used commands that are important to running ou
 	-c
 *	less
 *	| (pipe)
-*	>
-*	>>
+*	> (I/O redirection)
+*	>> (I/O redirection)
 *	grep
 *	* (wildcard)
 *	cp
