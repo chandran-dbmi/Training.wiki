@@ -14,6 +14,8 @@ FASTQ is a format is usually what is delivered from the sequencing lab, containi
 
 ![](https://www.samformat.info/images/sam_format_annotated_example.5108a0cd.jpg)
 
-
+SAM format is a text-based format containing biological sequences and the information pertaining to its alignment to a reference genome.  The alignment information comes in the form of position, mapping quality, and Concise Idiosyncratic Gapped Alignment Report (CIGAR) string.
 
 [BAM format](https://genome.sph.umich.edu/wiki/BAM#:~:text=The%20BAM%20Format%20is%20a%20binary%20format%20for%20storing%20sequence%20data.&text=The%20corresponding%20SAM%20Format%20can,to%20contain%20the%20same%20information.)
+
+BAM format is the information contained in SAM format in binary.  As the BAM is compressed, it is much smaller than its corresponding SAM file. 
